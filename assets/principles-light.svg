@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="How I work: Write the rules down first. Tax rules, planting rules, ledger invariants: each has a spec the tests check against. Check against something independent. A brute-force search, a hand-worked example, history the model never saw. Show the uncertainty. A forecast is a range, not a line. Where a number is a guess, the screen says so. Keep people's data theirs. Most of these run locally or in the browser, and every demo uses made-up data.">
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  .mono { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+  .draw { stroke-dasharray: 1; animation: draw 1.6s cubic-bezier(.2,.7,.2,1) backwards; }
+  .fade { animation: fade .6s ease-out backwards; }
+  .grow { transform-box: fill-box; transform-origin: bottom; animation: grow .9s cubic-bezier(.2,.7,.2,1) backwards; }
+  .growx { transform-box: fill-box; transform-origin: left; animation: growx .9s cubic-bezier(.2,.7,.2,1) backwards; }
+  .flow { stroke-dasharray: 4 6; animation: flow 1.2s linear infinite; }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } }
+  @keyframes grow { from { transform: scaleY(0); } }
+  @keyframes growx { from { transform: scaleX(0); } }
+  @keyframes flow { to { stroke-dashoffset: -20; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="879" height="299" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="32" y="44" font-size="13" font-weight="600" letter-spacing="1.2" fill="#0f766e">HOW I WORK</text>
+<g class="fade" style="animation-delay:0.15s">
+<text x="32" y="84" font-size="12" font-weight="700" class="mono" fill="#0f766e">01</text>
+<rect x="60" y="79" width="24" height="2" rx="1" fill="#0f766e" class="growx" style="animation-delay:0.30s"/>
+<text x="32" y="110" font-size="16" font-weight="700" fill="#1f2328">Write the rules down first</text>
+<text x="32" y="132" font-size="13.5" fill="#59636e">Tax rules, planting rules, ledger invariants:</text><text x="32" y="151" font-size="13.5" fill="#59636e">each has a spec the tests check against.</text>
+</g>
+<g class="fade" style="animation-delay:0.30s">
+<text x="448" y="84" font-size="12" font-weight="700" class="mono" fill="#0f766e">02</text>
+<rect x="476" y="79" width="24" height="2" rx="1" fill="#0f766e" class="growx" style="animation-delay:0.45s"/>
+<text x="448" y="110" font-size="16" font-weight="700" fill="#1f2328">Check against something independent</text>
+<text x="448" y="132" font-size="13.5" fill="#59636e">A brute-force search, a hand-worked example,</text><text x="448" y="151" font-size="13.5" fill="#59636e">history the model never saw.</text>
+</g>
+<g class="fade" style="animation-delay:0.45s">
+<text x="32" y="200" font-size="12" font-weight="700" class="mono" fill="#0f766e">03</text>
+<rect x="60" y="195" width="24" height="2" rx="1" fill="#0f766e" class="growx" style="animation-delay:0.60s"/>
+<text x="32" y="226" font-size="16" font-weight="700" fill="#1f2328">Show the uncertainty</text>
+<text x="32" y="248" font-size="13.5" fill="#59636e">A forecast is a range, not a line. Where a</text><text x="32" y="267" font-size="13.5" fill="#59636e">number is a guess, the screen says so.</text>
+</g>
+<g class="fade" style="animation-delay:0.60s">
+<text x="448" y="200" font-size="12" font-weight="700" class="mono" fill="#0f766e">04</text>
+<rect x="476" y="195" width="24" height="2" rx="1" fill="#0f766e" class="growx" style="animation-delay:0.75s"/>
+<text x="448" y="226" font-size="16" font-weight="700" fill="#1f2328">Keep people's data theirs</text>
+<text x="448" y="248" font-size="13.5" fill="#59636e">Most of these run locally or in the browser,</text><text x="448" y="267" font-size="13.5" fill="#59636e">and every demo uses made-up data.</text>
+</g>
+</svg>

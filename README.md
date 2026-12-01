@@ -3,12 +3,8 @@
   <img src="assets/header-light.svg" width="100%" alt="Michelle Vava, software engineer in Halifax, Nova Scotia. I build systems where the numbers have to be right: money, risk, and the forecasts people decide on.">
 </picture>
 
-<p>
-  <a href="https://portfolio-beta-three-8q8rlmg076.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/michellevava/">LinkedIn</a>
-</p>
-
-By day I build pricing and underwriting software for an insurer (C#, .NET, React, Azure). Outside work I build things I'd want to use, held to the same bar: the rules written down, the edge cases tested, and nothing that quietly gets the answer wrong.
+<a href="https://portfolio-beta-three-8q8rlmg076.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="34" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/michellevava/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="34" alt="LinkedIn"></picture></a>
 
 ### Recent work
 
@@ -34,11 +30,12 @@ Live demos: [kurima](https://kurima-six.vercel.app) · [loonie](https://loonie-a
 
 </details>
 
-### How I work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/principles-dark.svg">
+  <img src="assets/principles-light.svg" width="100%" alt="How I work. 01 Write the rules down first: tax rules, planting rules, ledger invariants each have a spec the tests check against. 02 Check against something independent: a brute-force search, a hand-worked example, history the model never saw. 03 Show the uncertainty: a forecast is a range, not a line. 04 Keep people's data theirs: most of these run locally or in the browser, and every demo uses made-up data.">
+</picture>
 
-- **Write the rules down before the code.** The tax rules, the planting rule, the ledger's invariants: each has a spec the tests check against.
-- **Check against something independent.** A brute-force search, a hand-worked example, history the model never saw.
-- **Show the uncertainty.** A forecast is a range, not a line. Where a number is a guess, the screen says so.
-- **Keep people's data theirs.** Most of these run locally or in the browser, and every demo uses made-up data.
-
-<sub>C# · .NET · TypeScript · React · Next.js · Node.js · Python · Rust · SQL Server · PostgreSQL · SQLite · Azure · Playwright · Vitest</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Day to day: C#, .NET, React, TypeScript, Azure, SQL Server. Side projects: Next.js, Node.js, Python, Rust, PostgreSQL, SQLite, Playwright, Vitest.">
+</picture>

@@ -81,6 +81,7 @@ function header(t) {
 <text x="40" y="112" font-size="40" font-weight="700" fill="${t.text}" class="fade" ${delay(0.1)}>Michelle Vava</text>
 <text x="40" y="152" font-size="17" fill="${t.muted}" class="fade" ${delay(0.25)}>I build systems where the numbers have to be right:</text>
 <text x="40" y="176" font-size="17" fill="${t.muted}" class="fade" ${delay(0.35)}>money, risk, and the forecasts people decide on.</text>
+<text x="40" y="212" font-size="12.5" fill="${t.muted}" class="fade" ${delay(0.5)}><tspan fill="${t.accent}">●</tspan>  By day: pricing and underwriting software for an insurer</text>
 <path d="${area}" fill="${t.accent}" opacity="0.08" class="fade" ${delay(1.9)}/>
 ${walks.map((w, i) => `<path d="${pathOf(w)}" pathLength="1" fill="none" stroke="${t.accent}" stroke-width="1" opacity="0.22" class="draw" ${delay(0.3 + i * 0.035)}/>`).join("\n")}
 <path d="${pathOf(median)}" pathLength="1" fill="none" stroke="${t.accent}" stroke-width="2.5" stroke-linecap="round" class="draw" ${delay(1.7)}/>
@@ -205,8 +206,77 @@ const CARDS = [
   { file: "loonie", name: "loonie", meta: "TypeScript · live demo", lines: ["Money tools for Canadian freelancers, built on a", "tested GST/HST/PST/QST tax engine."], motif: MOTIFS.quote },
 ];
 
+/* ---------- Links, principles, stack ---------- */
+
+// No font metrics in Node: a conservative per-character width keeps chips from clipping.
+const textWidth = (s, size) => s.length * size * 0.56;
+
+function link(t, label) {
+  const w = Math.round(textWidth(label, 13) + 44), h = 34;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}">
+<style>${baseStyle(t)}</style>
+<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="${h / 2}" fill="${t.card}" stroke="${t.border}"/>
+<circle cx="16" cy="${h / 2}" r="3.5" fill="${t.accent}"/>
+<text x="28" y="${h / 2 + 4.5}" font-size="13" font-weight="600" fill="${t.text}">${esc(label)} ↗</text>
+</svg>`;
+}
+
+const PRINCIPLES = [
+  ["Write the rules down first", ["Tax rules, planting rules, ledger invariants:", "each has a spec the tests check against."]],
+  ["Check against something independent", ["A brute-force search, a hand-worked example,", "history the model never saw."]],
+  ["Show the uncertainty", ["A forecast is a range, not a line. Where a", "number is a guess, the screen says so."]],
+  ["Keep people's data theirs", ["Most of these run locally or in the browser,", "and every demo uses made-up data."]],
+];
+
+function principles(t) {
+  const W = 880, H = 300, colW = 416;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="How I work: ${esc(PRINCIPLES.map(([h, l]) => `${h}. ${l.join(" ")}`).join(" "))}">
+<style>${baseStyle(t)}</style>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="${t.card}" stroke="${t.border}"/>
+<text x="32" y="44" font-size="13" font-weight="600" letter-spacing="1.2" fill="${t.accent}">HOW I WORK</text>
+${PRINCIPLES.map(([head, lines], i) => {
+  const x = 32 + (i % 2) * colW, y = 84 + Math.floor(i / 2) * 116;
+  return `<g class="fade" ${delay(0.15 + i * 0.15)}>
+<text x="${x}" y="${y}" font-size="12" font-weight="700" class="mono" fill="${t.accent}">0${i + 1}</text>
+<rect x="${x + 28}" y="${y - 5}" width="24" height="2" rx="1" fill="${t.accent}" class="growx" ${delay(0.3 + i * 0.15)}/>
+<text x="${x}" y="${y + 26}" font-size="16" font-weight="700" fill="${t.text}">${esc(head)}</text>
+${lines.map((l, k) => `<text x="${x}" y="${y + 48 + k * 19}" font-size="13.5" fill="${t.muted}">${esc(l)}</text>`).join("")}
+</g>`;
+}).join("\n")}
+</svg>`;
+}
+
+const STACK = [
+  ["Day to day", ["C#", ".NET", "React", "TypeScript", "Azure", "SQL Server"]],
+  ["Side projects", ["Next.js", "Node.js", "Python", "Rust", "PostgreSQL", "SQLite", "Playwright", "Vitest"]],
+];
+
+function stack(t) {
+  const W = 880, rowH = 40, H = 32 + STACK.length * rowH + 8;
+  let rows = "";
+  STACK.forEach(([label, items], r) => {
+    const y = 28 + r * rowH;
+    rows += `<text x="32" y="${y + 17}" font-size="12" fill="${t.muted}">${esc(label)}</text>`;
+    let x = 140;
+    items.forEach((item, i) => {
+      const w = Math.round(textWidth(item, 12) + 22);
+      rows += `<g class="fade" ${delay(0.05 * (i + r * 6))}><rect x="${x}" y="${y}" width="${w}" height="26" rx="13" fill="${t.bg}" stroke="${t.border}"/><text x="${x + w / 2}" y="${y + 17}" font-size="12" text-anchor="middle" fill="${t.text}">${esc(item)}</text></g>`;
+      x += w + 8;
+    });
+  });
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Tools: ${esc(STACK.map(([l, i]) => `${l}: ${i.join(", ")}`).join(". "))}">
+<style>${baseStyle(t)}</style>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="${t.card}" stroke="${t.border}"/>
+${rows}
+</svg>`;
+}
+
 for (const [mode, t] of Object.entries(THEMES)) {
   writeFileSync(join(out, `header-${mode}.svg`), header(t));
+  writeFileSync(join(out, `link-portfolio-${mode}.svg`), link(t, "Portfolio"));
+  writeFileSync(join(out, `link-linkedin-${mode}.svg`), link(t, "LinkedIn"));
+  writeFileSync(join(out, `principles-${mode}.svg`), principles(t));
+  writeFileSync(join(out, `stack-${mode}.svg`), stack(t));
   for (const c of CARDS) writeFileSync(join(out, `${c.file}-${mode}.svg`), card(t, c));
 }
 console.log(`Wrote ${2 + CARDS.length * 2} SVGs to ${out}`);
