@@ -271,7 +271,32 @@ ${rows}
 </svg>`;
 }
 
+const EARLIER = [
+  ["booknow", "BookNow", "Same-day booking for local services in Halifax", "Web + mobile"],
+  ["vehiclehub", "VehicleHub", "Vehicle manager for personal cars, families and small fleets", "TypeScript"],
+  ["ridesplit", "RideSplit", "Car-sharing for students and commuters", "React Native · Expo beta"],
+  ["shareeats", "ShareEats", "Community food marketplace, a university team project", "Django · PostgreSQL"],
+  ["eats", "eatsbymichelle.com", "Site for my meal-prep business", "Live site"],
+];
+
+/** One slim row per earlier project; stacked, they read as a list inside one frame. */
+function earlierRow(t, [, name, desc, meta], i) {
+  const W = 880, H = 48;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`${name}: ${desc}`)}">
+<style>${baseStyle(t)}</style>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${t.card}" stroke="${t.border}"/>
+<g class="fade" ${delay(i * 0.08)}>
+<text x="24" y="29" font-size="14" font-weight="700" fill="${t.text}">${esc(name)}</text>
+<text x="${24 + 180}" y="29" font-size="13.5" fill="${t.muted}">${esc(desc)}</text>
+<text x="${W - 24}" y="29" font-size="12" text-anchor="end" fill="${t.muted}">${esc(meta)} ↗</text>
+</g>
+</svg>`;
+}
+
 for (const [mode, t] of Object.entries(THEMES)) {
+  EARLIER.forEach((row, i) => writeFileSync(join(out, `earlier-${row[0]}-${mode}.svg`), earlierRow(t, row, i)));
+  writeFileSync(join(out, `link-kurima-${mode}.svg`), link(t, "Try kurima live"));
+  writeFileSync(join(out, `link-loonie-${mode}.svg`), link(t, "Try loonie live"));
   writeFileSync(join(out, `header-${mode}.svg`), header(t));
   writeFileSync(join(out, `link-portfolio-${mode}.svg`), link(t, "Portfolio"));
   writeFileSync(join(out, `link-linkedin-${mode}.svg`), link(t, "LinkedIn"));

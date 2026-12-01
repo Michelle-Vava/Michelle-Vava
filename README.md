@@ -17,18 +17,16 @@
 <a href="https://github.com/Michelle-Vava/montecarlo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/montecarlo-dark.svg"><img src="assets/montecarlo-light.svg" width="49%" alt="montecarlo: describe what you're unsure about, get the odds"></picture></a>
 <a href="https://github.com/Michelle-Vava/loonie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/loonie-dark.svg"><img src="assets/loonie-light.svg" width="49%" alt="loonie: money tools for Canadian freelancers on a tested sales-tax engine"></picture></a>
 
-Live demos: [kurima](https://kurima-six.vercel.app) · [loonie](https://loonie-alpha.vercel.app)
+<a href="https://kurima-six.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-kurima-dark.svg"><img src="assets/link-kurima-light.svg" height="34" alt="Try kurima live"></picture></a>
+<a href="https://loonie-alpha.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-loonie-dark.svg"><img src="assets/link-loonie-light.svg" height="34" alt="Try loonie live"></picture></a>
 
-<details>
-<summary>Earlier projects</summary>
+### Earlier work
 
-- [BookNow](https://github.com/Michelle-Vava/BookNow): same-day booking for local services in Halifax, web and mobile
-- [VehicleHub](https://github.com/Michelle-Vava/VehicleHub): vehicle manager for personal cars, families and small fleets
-- [RideSplit](https://github.com/Michelle-Vava/rideapp): car-sharing for students and commuters (React Native, Expo beta)
-- [ShareEats](https://github.com/Michelle-Vava/ShareEats): community food marketplace, a university team project (Django, PostgreSQL)
-- [eatsbymichelle.com](https://www.eatsbymichelle.com): site for my meal-prep business
-
-</details>
+<a href="https://github.com/Michelle-Vava/BookNow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/earlier-booknow-dark.svg"><img src="assets/earlier-booknow-light.svg" width="100%" alt="BookNow: same-day booking for local services in Halifax"></picture></a>
+<a href="https://github.com/Michelle-Vava/VehicleHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/earlier-vehiclehub-dark.svg"><img src="assets/earlier-vehiclehub-light.svg" width="100%" alt="VehicleHub: vehicle manager for personal cars, families and small fleets"></picture></a>
+<a href="https://github.com/Michelle-Vava/rideapp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/earlier-ridesplit-dark.svg"><img src="assets/earlier-ridesplit-light.svg" width="100%" alt="RideSplit: car-sharing for students and commuters"></picture></a>
+<a href="https://github.com/Michelle-Vava/ShareEats"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/earlier-shareeats-dark.svg"><img src="assets/earlier-shareeats-light.svg" width="100%" alt="ShareEats: community food marketplace"></picture></a>
+<a href="https://www.eatsbymichelle.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/earlier-eats-dark.svg"><img src="assets/earlier-eats-light.svg" width="100%" alt="eatsbymichelle.com: site for my meal-prep business"></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/principles-dark.svg">
@@ -38,4 +36,9 @@ Live demos: [kurima](https://kurima-six.vercel.app) · [loonie](https://loonie-a
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <img src="assets/stack-light.svg" width="100%" alt="Day to day: C#, .NET, React, TypeScript, Azure, SQL Server. Side projects: Next.js, Node.js, Python, Rust, PostgreSQL, SQLite, Playwright, Vitest.">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" width="100%" alt="My GitHub activity over the last year, updated daily.">
 </picture>
