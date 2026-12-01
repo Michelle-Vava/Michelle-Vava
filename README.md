@@ -1,83 +1,44 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Michelle Vava, full-stack engineer in Halifax, Nova Scotia. I replace complex spreadsheets with software people trust."/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Michelle Vava, software engineer in Halifax, Nova Scotia. I build systems where the numbers have to be right: money, risk, and the forecasts people decide on.">
+</picture>
+
+<p>
+  <a href="https://portfolio-beta-three-8q8rlmg076.vercel.app">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/michellevava/">LinkedIn</a>
 </p>
 
-<p align="center">
-  <a href="https://portfolio-beta-three-8q8rlmg076.vercel.app"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/michellevava/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>
-  <a href="https://www.eatsbymichelle.com"><img src="assets/btn-eats.svg" height="46" alt="Eats by Michelle"/></a>
-</p>
+By day I build pricing and underwriting software for an insurer (C#, .NET, React, Azure). Outside work I build things I'd want to use, held to the same bar: the rules written down, the edge cases tested, and nothing that quietly gets the answer wrong.
 
-<br/>
+### Recent work
 
-### 👩🏽‍💻 About me
+<a href="https://github.com/Michelle-Vava/world-energy-sim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/world-energy-sim-dark.svg"><img src="assets/world-energy-sim-light.svg" width="49%" alt="world-energy-sim: simulates the world's energy system on real data"></picture></a>
+<a href="https://github.com/Michelle-Vava/local-search"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/local-search-dark.svg"><img src="assets/local-search-light.svg" width="49%" alt="local-search: a search engine for your own files, written in Rust"></picture></a>
+<a href="https://github.com/Michelle-Vava/ledgerly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ledgerly-dark.svg"><img src="assets/ledgerly-light.svg" width="49%" alt="ledgerly: household finance on a double-entry journal, with what-if forecasts"></picture></a>
+<a href="https://github.com/Michelle-Vava/kurima"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kurima-dark.svg"><img src="assets/kurima-light.svg" width="49%" alt="kurima: should I plant yet? Rain data turned into a planting signal for farmers"></picture></a>
+<a href="https://github.com/Michelle-Vava/pushready"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pushready-dark.svg"><img src="assets/pushready-light.svg" width="49%" alt="pushready: checks a repo for secrets and mistakes before you make it public"></picture></a>
+<a href="https://github.com/Michelle-Vava/specdrift"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/specdrift-dark.svg"><img src="assets/specdrift-light.svg" width="49%" alt="specdrift: explains which API changes break your clients"></picture></a>
+<a href="https://github.com/Michelle-Vava/montecarlo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/montecarlo-dark.svg"><img src="assets/montecarlo-light.svg" width="49%" alt="montecarlo: describe what you're unsure about, get the odds"></picture></a>
+<a href="https://github.com/Michelle-Vava/loonie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/loonie-dark.svg"><img src="assets/loonie-light.svg" width="49%" alt="loonie: money tools for Canadian freelancers on a tested sales-tax engine"></picture></a>
 
-- 💼 **Software Developer at AXIS Capital** (since 2020: data analyst → intern → developer). I turn Excel-driven pricing and underwriting workflows into **C# / .NET + React** apps on **Azure**, including a central pricing platform replacing **80+ legacy workbooks**.
-- 🎓 **B.Sc. Computer Science (Co-op)**, St. Francis Xavier University
-- 🧠 If software controls money, risk or decisions, "mostly correct" isn't good enough. I care about **correctness, clear business rules and maintainability**.
-- 🌱 After hours I build my own products: Canadian tax tools, booking, vehicle management, and a site for my meal-prep business.
-- 🏃🏽‍♀️ Former varsity track & field athlete · Top 64, March Madness Pitch Competition (2021)
-
-<br/>
-
-### 🛠️ What I'm building
-
-<p align="center">
-  <a href="https://github.com/Michelle-Vava/loonie"><img src="assets/card-loonie.svg" width="49%" alt="Loonie: tax tools, money coaching and quotes for Canadian freelancers"/></a>
-  <a href="https://github.com/Michelle-Vava/BookNow"><img src="assets/card-booknow.svg" width="49%" alt="BookNow: same-day booking for local services in Halifax"/></a>
-  <a href="https://github.com/Michelle-Vava/VehicleHub"><img src="assets/card-vehiclehub.svg" width="49%" alt="VehicleHub: vehicle manager for personal cars, families and small fleets"/></a>
-  <a href="https://github.com/Michelle-Vava/eatsbymichelle"><img src="assets/card-eats.svg" width="49%" alt="Eats by Michelle: website for my Halifax home-cooking service"/></a>
-</p>
+Live demos: [kurima](https://kurima-six.vercel.app) · [loonie](https://loonie-alpha.vercel.app)
 
 <details>
-<summary><b>📱 More projects: mobile betas and earlier work</b></summary>
-<br/>
+<summary>Earlier projects</summary>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**RideSplit**](https://github.com/Michelle-Vava/rideapp) | Car-sharing for students and commuters: passenger and driver roles, map discovery, working Expo beta | React Native · Expo · Zustand · NativeWind |
-| [**The Link**](https://github.com/Michelle-Vava/demo-app) | Find, create and join local pickup sports games | React Native · Expo · React Native Maps |
-| [**ShareEats**](https://github.com/Michelle-Vava/ShareEats) | Community food marketplace, built as a university team project | Python · Django · PostgreSQL · Docker |
+- [BookNow](https://github.com/Michelle-Vava/BookNow): same-day booking for local services in Halifax, web and mobile
+- [VehicleHub](https://github.com/Michelle-Vava/VehicleHub): vehicle manager for personal cars, families and small fleets
+- [RideSplit](https://github.com/Michelle-Vava/rideapp): car-sharing for students and commuters (React Native, Expo beta)
+- [ShareEats](https://github.com/Michelle-Vava/ShareEats): community food marketplace, a university team project (Django, PostgreSQL)
+- [eatsbymichelle.com](https://www.eatsbymichelle.com): site for my meal-prep business
 
 </details>
 
-<br/>
+### How I work
 
-### 🧰 Tech stack
+- **Write the rules down before the code.** The tax rules, the planting rule, the ledger's invariants: each has a spec the tests check against.
+- **Check against something independent.** A brute-force search, a hand-worked example, history the model never saw.
+- **Show the uncertainty.** A forecast is a range, not a line. Where a number is a guess, the screen says so.
+- **Keep people's data theirs.** Most of these run locally or in the browser, and every demo uses made-up data.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,python,react,nextjs,vite,tailwind&perline=9" alt="C#, .NET, TypeScript, JavaScript, Python, React, Next.js, Vite, Tailwind"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,django,postgres,prisma,redis,supabase,azure&perline=9" alt="Node.js, NestJS, Django, PostgreSQL, Prisma, Redis, Supabase, Azure"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=docker,vercel,heroku,githubactions,git,jest,vitest,visualstudio,vscode&perline=9" alt="Docker, Vercel, Heroku, GitHub Actions, Git, Jest, Vitest, Visual Studio, VS Code"/>
-</p>
-
-<p align="center"><sub><b>Also:</b> ASP.NET MVC · SQL Server · React Native · Expo · TanStack Query · Zustand · Framer Motion · Socket.IO · Clerk · Stripe · Playwright</sub></p>
-
-<br/>
-
-### 📈 Live activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Michelle-Vava&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=2dd4bf&icon_color=2dd4bf&text_color=cbd5e1&ring_color=2dd4bf&border_radius=16" width="49%" alt="GitHub stats"/>
-  <img src="https://streak-stats.demolab.com?user=Michelle-Vava&hide_border=true&border_radius=16&background=0d1117&ring=2dd4bf&fire=f59e0b&currStreakLabel=2dd4bf&sideLabels=cbd5e1&dates=94a3b8&currStreakNum=f1f5f9&sideNums=f1f5f9&stroke=1f2937" width="49%" alt="Contribution streak"/>
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/14B8A6/Michelle-Vava" width="100%" alt="Contribution calendar"/>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Michelle-Vava/Michelle-Vava/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Michelle-Vava/Michelle-Vava/output/snake.svg"/>
-  <img src="https://raw.githubusercontent.com/Michelle-Vava/Michelle-Vava/output/snake.svg" width="100%" alt="Snake eating my contribution graph"/>
-</picture>
-
-<br/>
-
-<p align="center">
-  <sub><i>Always happy to talk about turning spreadsheets into software, Canadian tax logic, or a good meal-prep menu.</i> 🍲</sub>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=Michelle-Vava&style=flat-square&color=14b8a6&label=profile+views" alt="Profile views"/>
-</p>
+<sub>C# · .NET · TypeScript · React · Next.js · Node.js · Python · Rust · SQL Server · PostgreSQL · SQLite · Azure · Playwright · Vitest</sub>

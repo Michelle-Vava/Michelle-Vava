@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="230" viewBox="0 0 440 230" role="img" aria-label="ledgerly: Household finance on a double-entry journal: always balanced, undoable, with what-if forecasts.">
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  .mono { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+  .draw { stroke-dasharray: 1; animation: draw 1.6s cubic-bezier(.2,.7,.2,1) backwards; }
+  .fade { animation: fade .6s ease-out backwards; }
+  .grow { transform-box: fill-box; transform-origin: bottom; animation: grow .9s cubic-bezier(.2,.7,.2,1) backwards; }
+  .growx { transform-box: fill-box; transform-origin: left; animation: growx .9s cubic-bezier(.2,.7,.2,1) backwards; }
+  .flow { stroke-dasharray: 4 6; animation: flow 1.2s linear infinite; }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } }
+  @keyframes grow { from { transform: scaleY(0); } }
+  @keyframes growx { from { transform: scaleX(0); } }
+  @keyframes flow { to { stroke-dashoffset: -20; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="439" height="229" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="24" y="42" font-size="20" font-weight="700" fill="#1f2328">ledgerly</text>
+<text x="24" y="64" font-size="12" fill="#59636e">TypeScript · Next.js · SQLite</text>
+<text x="24" y="96" font-size="14" fill="#1f2328" opacity="0.88">Household finance on a double-entry journal:</text>
+<text x="24" y="117" font-size="14" fill="#1f2328" opacity="0.88">always balanced, undoable, with what-if forecasts.</text>
+<line x1="24" x2="416" y1="206" y2="206" stroke="#d0d7de"/>
+<path d="M24.0,182.7L37.5,180.7L51.0,179.6L64.6,177.9L78.1,177.2L91.6,175.0L105.1,174.0L118.6,172.3L132.1,171.2L145.7,170.1L159.2,168.4L172.7,166.4L186.2,165.1L199.7,163.6L213.2,162.3L226.8,161.5L240.3,159.7L253.8,159.8L267.3,158.6L280.8,157.0L294.3,156.1L307.9,155.4L321.4,153.7L334.9,152.9L348.4,152.0L361.9,150.4L375.4,149.2L389.0,147.9L402.5,145.9L416.0,144.5L416.0,175.5L402.5,175.8L389.0,176.7L375.4,177.0L361.9,177.0L348.4,177.6L334.9,177.4L321.4,177.2L307.9,177.8L294.3,177.4L280.8,177.3L267.3,177.8L253.8,177.9L240.3,176.8L226.8,177.5L213.2,177.2L199.7,177.5L186.2,177.9L172.7,178.1L159.2,179.0L145.7,179.7L132.1,179.7L118.6,179.8L105.1,180.4L91.6,180.4L78.1,181.5L64.6,181.1L51.0,181.8L37.5,181.8L24.0,182.7Z" fill="#0f766e" opacity="0.12" class="fade" style="animation-delay:1.20s"/>
+<path d="M24.0,183.4L37.5,182.2L51.0,182.5L64.6,181.7L78.1,181.0L91.6,180.7L105.1,180.2L118.6,179.1L132.1,178.4L145.7,177.4L159.2,177.6L172.7,177.0L186.2,176.4L199.7,175.4L213.2,174.6L226.8,173.5L240.3,172.8L253.8,171.4L267.3,171.1L280.8,170.9L294.3,170.0L307.9,168.9L321.4,167.8L334.9,166.4L348.4,166.1L361.9,165.5L375.4,164.7L389.0,162.9L402.5,162.6L416.0,161.5L416.0,204.0L402.5,203.6L389.0,202.5L375.4,202.8L361.9,202.2L348.4,201.3L334.9,200.1L321.4,200.0L307.9,199.7L294.3,199.4L280.8,198.8L267.3,197.5L253.8,196.4L240.3,196.2L226.8,195.5L213.2,195.2L199.7,194.5L186.2,194.0L172.7,193.2L159.2,192.2L145.7,190.6L132.1,190.1L118.6,189.4L105.1,189.0L91.6,188.0L78.1,186.8L64.6,186.1L51.0,185.4L37.5,183.7L24.0,183.4Z" fill="#9a6700" opacity="0.12" class="fade" style="animation-delay:1.40s"/>
+<path d="M24.0,182.7L37.5,181.2L51.0,180.7L64.6,179.5L78.1,179.4L91.6,177.7L105.1,177.2L118.6,176.0L132.1,175.4L145.7,174.9L159.2,173.7L172.7,172.3L186.2,171.5L199.7,170.5L213.2,169.8L226.8,169.5L240.3,168.2L253.8,168.9L267.3,168.2L280.8,167.2L294.3,166.7L307.9,166.6L321.4,165.4L334.9,165.2L348.4,164.8L361.9,163.7L375.4,163.1L389.0,162.3L402.5,160.8L416.0,160.0" pathLength="1" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" class="draw"/>
+<path d="M24.0,183.4L37.5,182.9L51.0,183.9L64.6,183.9L78.1,183.9L91.6,184.3L105.1,184.6L118.6,184.3L132.1,184.2L145.7,184.0L159.2,184.9L172.7,185.1L186.2,185.2L199.7,185.0L213.2,184.9L226.8,184.5L240.3,184.5L253.8,183.9L267.3,184.3L280.8,184.8L294.3,184.7L307.9,184.3L321.4,183.9L334.9,183.3L348.4,183.7L361.9,183.8L375.4,183.8L389.0,182.7L402.5,183.1L416.0,182.7" pathLength="1" fill="none" stroke="#9a6700" stroke-width="2.2" stroke-linecap="round" class="draw" style="animation-delay:0.30s"/>
+<text x="416" y="153.98847433559467" font-size="11" text-anchor="end" fill="#0f766e" class="fade" style="animation-delay:1.50s">as is</text>
+<text x="416" y="198.72294849180813" font-size="11" text-anchor="end" fill="#9a6700" class="fade" style="animation-delay:1.60s">with the car loan</text>
+</svg>

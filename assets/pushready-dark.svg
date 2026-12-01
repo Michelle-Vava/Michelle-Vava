@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="230" viewBox="0 0 440 230" role="img" aria-label="pushready: Checks a repo before you make it public: secrets left in history, committed .env, missing licence.">
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  .mono { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+  .draw { stroke-dasharray: 1; animation: draw 1.6s cubic-bezier(.2,.7,.2,1) backwards; }
+  .fade { animation: fade .6s ease-out backwards; }
+  .grow { transform-box: fill-box; transform-origin: bottom; animation: grow .9s cubic-bezier(.2,.7,.2,1) backwards; }
+  .growx { transform-box: fill-box; transform-origin: left; animation: growx .9s cubic-bezier(.2,.7,.2,1) backwards; }
+  .flow { stroke-dasharray: 4 6; animation: flow 1.2s linear infinite; }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } }
+  @keyframes grow { from { transform: scaleY(0); } }
+  @keyframes growx { from { transform: scaleX(0); } }
+  @keyframes flow { to { stroke-dashoffset: -20; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="439" height="229" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="24" y="42" font-size="20" font-weight="700" fill="#e6edf3">pushready</text>
+<text x="24" y="64" font-size="12" fill="#8b949e">Node.js · CLI</text>
+<text x="24" y="96" font-size="14" fill="#e6edf3" opacity="0.88">Checks a repo before you make it public: secrets</text>
+<text x="24" y="117" font-size="14" fill="#e6edf3" opacity="0.88">left in history, committed .env, missing licence.</text>
+<rect x="24" y="130" width="392" height="76" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="36" y="146" font-size="11" class="mono" fill="#8b949e">$ pushready ./my-app</text>
+<g class="fade" style="animation-delay:0.40s"><text x="38" y="162" font-size="11" class="mono" fill="#3fb950">✔</text><text x="54" y="162" font-size="11" class="mono" fill="#e6edf3">No private keys in git history</text></g>
+<g class="fade" style="animation-delay:0.75s"><text x="38" y="174" font-size="11" class="mono" fill="#f85149">✖</text><text x="54" y="174" font-size="11" class="mono" fill="#e6edf3">.env committed: still on main</text></g>
+<g class="fade" style="animation-delay:1.10s"><text x="38" y="186" font-size="11" class="mono" fill="#d29922">!</text><text x="54" y="186" font-size="11" class="mono" fill="#e6edf3">README.md is very short</text></g>
+<g class="fade" style="animation-delay:1.45s"><text x="38" y="198" font-size="11" class="mono" fill="#3fb950">✔</text><text x="54" y="198" font-size="11" class="mono" fill="#e6edf3">LICENSE found</text></g>
+</svg>

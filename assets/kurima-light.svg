@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="230" viewBox="0 0 440 230" role="img" aria-label="kurima: Should I plant yet? Satellite rain data turned into a plant-or-wait signal for farmers across Africa.">
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  .mono { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+  .draw { stroke-dasharray: 1; animation: draw 1.6s cubic-bezier(.2,.7,.2,1) backwards; }
+  .fade { animation: fade .6s ease-out backwards; }
+  .grow { transform-box: fill-box; transform-origin: bottom; animation: grow .9s cubic-bezier(.2,.7,.2,1) backwards; }
+  .growx { transform-box: fill-box; transform-origin: left; animation: growx .9s cubic-bezier(.2,.7,.2,1) backwards; }
+  .flow { stroke-dasharray: 4 6; animation: flow 1.2s linear infinite; }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } }
+  @keyframes grow { from { transform: scaleY(0); } }
+  @keyframes growx { from { transform: scaleX(0); } }
+  @keyframes flow { to { stroke-dashoffset: -20; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="439" height="229" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="24" y="42" font-size="20" font-weight="700" fill="#1f2328">kurima</text>
+<text x="24" y="64" font-size="12" fill="#59636e">TypeScript · PWA · live demo</text>
+<text x="24" y="96" font-size="14" fill="#1f2328" opacity="0.88">Should I plant yet? Satellite rain data turned into</text>
+<text x="24" y="117" font-size="14" fill="#1f2328" opacity="0.88">a plant-or-wait signal for farmers across Africa.</text>
+<rect x="25.5" y="194.7" width="10.1" height="9.3" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.00s"/>
+<rect x="38.6" y="192.9" width="10.1" height="11.1" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.03s"/>
+<rect x="51.6" y="188.5" width="10.1" height="15.5" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.06s"/>
+<rect x="64.7" y="200.9" width="10.1" height="3.1" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.09s"/>
+<rect x="77.8" y="192.9" width="10.1" height="11.1" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.12s"/>
+<rect x="90.8" y="195.3" width="10.1" height="8.7" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.15s"/>
+<rect x="103.9" y="196.4" width="10.1" height="7.6" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.18s"/>
+<rect x="117.0" y="200.9" width="10.1" height="3.1" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.21s"/>
+<rect x="130.0" y="200.8" width="10.1" height="3.2" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.24s"/>
+<rect x="143.1" y="196.8" width="10.1" height="7.2" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.27s"/>
+<rect x="156.2" y="200.9" width="10.1" height="3.1" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.30s"/>
+<rect x="169.2" y="193.1" width="10.1" height="10.9" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.33s"/>
+<rect x="182.3" y="196.4" width="10.1" height="7.6" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.36s"/>
+<rect x="195.4" y="189.3" width="10.1" height="14.7" rx="2" fill="#59636e" opacity="0.45" class="grow" style="animation-delay:0.39s"/>
+<rect x="208.4" y="198.2" width="10.1" height="5.8" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.42s"/>
+<rect x="221.5" y="200.9" width="10.1" height="3.1" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.45s"/>
+<rect x="234.6" y="190.5" width="10.1" height="13.5" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.48s"/>
+<rect x="247.6" y="200.9" width="10.1" height="3.1" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.51s"/>
+<rect x="260.7" y="190.5" width="10.1" height="13.5" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.54s"/>
+<rect x="273.8" y="162.4" width="10.1" height="41.6" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.57s"/>
+<rect x="286.8" y="155.6" width="10.1" height="48.4" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.60s"/>
+<rect x="299.9" y="155.5" width="10.1" height="48.5" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.63s"/>
+<rect x="313.0" y="166.4" width="10.1" height="37.6" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.66s"/>
+<rect x="326.0" y="173.6" width="10.1" height="30.4" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.69s"/>
+<rect x="339.1" y="163.8" width="10.1" height="40.2" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.72s"/>
+<rect x="352.2" y="169.1" width="10.1" height="34.9" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.75s"/>
+<rect x="365.2" y="158.2" width="10.1" height="45.8" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.78s"/>
+<rect x="378.3" y="160.3" width="10.1" height="43.7" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.81s"/>
+<rect x="391.4" y="165.0" width="10.1" height="39.0" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.84s"/>
+<rect x="404.4" y="152.4" width="10.1" height="51.6" rx="2" fill="#0f766e" opacity="0.9" class="grow" style="animation-delay:0.87s"/>
+<line x1="206.93333333333334" x2="206.93333333333334" y1="138" y2="206" stroke="#d0d7de" stroke-dasharray="3 3"/>
+<text x="200.93333333333334" y="146" font-size="10" text-anchor="end" fill="#59636e">last 2 weeks</text>
+<text x="212.93333333333334" y="146" font-size="10" fill="#59636e">forecast</text>
+<rect x="352" y="132" width="64" height="20" rx="10" fill="#1a7f37" class="fade" style="animation-delay:1.20s"/>
+<text x="384" y="146" font-size="11" font-weight="700" text-anchor="middle" fill="#f6f8fa" class="fade" style="animation-delay:1.20s">PLANT</text>
+</svg>

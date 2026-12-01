@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="230" viewBox="0 0 440 230" role="img" aria-label="local-search: A search engine for your own files, from scratch: inverted index, BM25 ranking, incremental updates.">
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  .mono { font-family: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+  .draw { stroke-dasharray: 1; animation: draw 1.6s cubic-bezier(.2,.7,.2,1) backwards; }
+  .fade { animation: fade .6s ease-out backwards; }
+  .grow { transform-box: fill-box; transform-origin: bottom; animation: grow .9s cubic-bezier(.2,.7,.2,1) backwards; }
+  .growx { transform-box: fill-box; transform-origin: left; animation: growx .9s cubic-bezier(.2,.7,.2,1) backwards; }
+  .flow { stroke-dasharray: 4 6; animation: flow 1.2s linear infinite; }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } }
+  @keyframes grow { from { transform: scaleY(0); } }
+  @keyframes growx { from { transform: scaleX(0); } }
+  @keyframes flow { to { stroke-dashoffset: -20; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="439" height="229" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="24" y="42" font-size="20" font-weight="700" fill="#1f2328">local-search</text>
+<text x="24" y="64" font-size="12" fill="#59636e">Rust · in progress</text>
+<text x="24" y="96" font-size="14" fill="#1f2328" opacity="0.88">A search engine for your own files, from scratch:</text>
+<text x="24" y="117" font-size="14" fill="#1f2328" opacity="0.88">inverted index, BM25 ranking, incremental updates.</text>
+<rect x="24" y="140" width="140" height="24" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+<text x="34" y="156" font-size="12" class="mono fade" fill="#1f2328">"kelvin wave"</text>
+<text x="24" y="184" font-size="11" fill="#59636e" class="fade" style="animation-delay:0.80s">BM25 · 4 of 1,284 files</text>
+<rect x="336" y="143" width="74.4" height="8" rx="4" fill="#0f766e" opacity="1.00" class="growx" style="animation-delay:0.30s"/>
+<text x="328" y="150" font-size="10.5" text-anchor="end" class="mono fade" fill="#59636e" style="animation-delay:0.30s">notes/enso.md</text>
+<rect x="336" y="158" width="61.8" height="8" rx="4" fill="#0f766e" opacity="0.82" class="growx" style="animation-delay:0.42s"/>
+<text x="328" y="165" font-size="10.5" text-anchor="end" class="mono fade" fill="#59636e" style="animation-delay:0.42s">papers/kelvin-waves.md</text>
+<rect x="336" y="173" width="45.7" height="8" rx="4" fill="#0f766e" opacity="0.64" class="growx" style="animation-delay:0.54s"/>
+<text x="328" y="180" font-size="10.5" text-anchor="end" class="mono fade" fill="#59636e" style="animation-delay:0.54s">src/ocean.rs</text>
+<rect x="336" y="188" width="29.6" height="8" rx="4" fill="#0f766e" opacity="0.46" class="growx" style="animation-delay:0.66s"/>
+<text x="328" y="195" font-size="10.5" text-anchor="end" class="mono fade" fill="#59636e" style="animation-delay:0.66s">README.md</text>
+</svg>
